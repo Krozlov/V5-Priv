@@ -137,6 +137,9 @@ open class GuiRendererBackend {
     internal fun scaleSkija(x: Float, y: Float) = canvas?.scale(x, y) != null
     internal fun rotateSkija(degrees: Float) = canvas?.rotate(degrees) != null
 
+    fun beginFrame(width: Float = 0f, height: Float = 0f) = Unit
+    fun endFrame() = Unit
+    fun setGlobalCompositeOperation(op: Any? = null) = Unit
     fun blurBackground() = Unit
     fun save() {
         canvas?.save() ?: return

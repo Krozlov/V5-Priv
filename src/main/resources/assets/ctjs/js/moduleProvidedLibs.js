@@ -39,6 +39,10 @@
     global.Priority = Java.class("com.chattriggers.ctjs.api.triggers.Trigger").Priority;
     global.Console = Java.type("com.chattriggers.ctjs.engine.Console").INSTANCE;
     global.Render2D = Java.class("com.chattriggers.ctjs.api.render.Render2D").INSTANCE;
+    global.Renderer = global.Render2D;
+    global.NVG = global.Render2D;
+    global.RenderUtils = Java.class("com.chattriggers.ctjs.api.render.Render3D").INSTANCE;
+    global.RenderColor = Java.class("com.chattriggers.ctjs.api.render.Render3D$Color");
     const JSErrorReporter = Java.type("com.chattriggers.ctjs.internal.engine.JSErrorReporter").INSTANCE;
     global.cancel = event => {
         if (event instanceof CancellableEvent) {
